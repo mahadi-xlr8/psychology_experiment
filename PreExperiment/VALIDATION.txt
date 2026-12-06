@@ -1,3 +1,19 @@
+Revision v7 — 2026-12-06
+
+Changes:
+- Removed ", Kenya" from the Maasai Mara familiarity question.
+- Updated the stated lesson length from 3 minutes 14 seconds to 3 minutes 18 seconds.
+- Updated screens.json and screening.psyexp together; audio files are unchanged.
+
+Checks for v7:
+- Parsed JSON and XML; all 18 displayed texts agree.
+- Verified only the two requested text fields changed in JSON and XML.
+- Verified the build script parses and refreshed SHA256SUMS.txt.
+- No GUI or end-to-end run performed for this text revision.
+- The stated lesson duration was supplied by the user; the lesson recording is not included.
+
+Historical validation follows:
+------------------------------------------------------------
 Revision v6 — 2026-12-06
 
 Changes:

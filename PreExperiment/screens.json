@@ -72,7 +72,7 @@
   },
   {
     "name": "screen_maasai_mara",
-    "text": "Before this study, how familiar were you with\nMaasai Mara National Reserve, Kenya?\n\n1 — Not at all\n2 — Slightly\n3 — Moderately\n4 — Very\n5 — Extremely",
+    "text": "Before this study, how familiar were you with\nMaasai Mara National Reserve?\n\n1 — Not at all\n2 — Slightly\n3 — Moderately\n4 — Very\n5 — Extremely",
     "keys": [
       "1",
       "2",
@@ -196,7 +196,7 @@
   },
   {
     "name": "screen_instructions_audio",
-    "text": "THE LESSON · 1/2\n\n• Listen once to an English lesson.\n  Length: about 3 minutes 14 seconds.\n• Topic: Maasai Mara National Reserve.\n• Focus on the audio.\n• Do not take notes, replay, switch tabs\n  or use other resources.\n\nPress SPACE to read on.",
+    "text": "THE LESSON · 1/2\n\n• Listen once to an English lesson.\n  Length: about 3 minutes 18 seconds.\n• Topic: Maasai Mara National Reserve.\n• Focus on the audio.\n• Do not take notes, replay, switch tabs\n  or use other resources.\n\nPress SPACE to read on.",
     "keys": [
       "space"
     ],

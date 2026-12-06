@@ -343,7 +343,7 @@
         <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
         <Param name="stopVal" val="" valType="code" updates="constant" />
         <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
-        <Param name="text" val="Before this study, how familiar were you with&#10;Maasai Mara National Reserve, Kenya?&#10;&#10;1 — Not at all&#10;2 — Slightly&#10;3 — Moderately&#10;4 — Very&#10;5 — Extremely" valType="str" updates="constant" />
+        <Param name="text" val="Before this study, how familiar were you with&#10;Maasai Mara National Reserve?&#10;&#10;1 — Not at all&#10;2 — Slightly&#10;3 — Moderately&#10;4 — Very&#10;5 — Extremely" valType="str" updates="constant" />
         <Param name="font" val="Arial" valType="str" updates="constant" />
         <Param name="color" val="white" valType="color" updates="constant" />
         <Param name="colorSpace" val="rgb" valType="str" updates="constant" />
@@ -869,7 +869,7 @@
         <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
         <Param name="stopVal" val="" valType="code" updates="constant" />
         <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
-        <Param name="text" val="THE LESSON · 1/2&#10;&#10;• Listen once to an English lesson.&#10;  Length: about 3 minutes 14 seconds.&#10;• Topic: Maasai Mara National Reserve.&#10;• Focus on the audio.&#10;• Do not take notes, replay, switch tabs&#10;  or use other resources.&#10;&#10;Press SPACE to read on." valType="str" updates="constant" />
+        <Param name="text" val="THE LESSON · 1/2&#10;&#10;• Listen once to an English lesson.&#10;  Length: about 3 minutes 18 seconds.&#10;• Topic: Maasai Mara National Reserve.&#10;• Focus on the audio.&#10;• Do not take notes, replay, switch tabs&#10;  or use other resources.&#10;&#10;Press SPACE to read on." valType="str" updates="constant" />
         <Param name="font" val="Arial" valType="str" updates="constant" />
         <Param name="color" val="white" valType="color" updates="constant" />
         <Param name="colorSpace" val="rgb" valType="str" updates="constant" />
