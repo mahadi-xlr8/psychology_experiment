@@ -1,0 +1,990 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PsychoPy2experiment version="2025.2.0" encoding="utf-8">
+  <Settings>
+    <Param name="expName" val="Person3_screening" valType="str" updates="constant" />
+    <Param name="Show info dlg" val="False" valType="bool" updates="constant" />
+    <Param name="Experiment info" val="{'participant': ''}" valType="code" updates="constant" />
+    <Param name="Full-screen window" val="True" valType="bool" updates="constant" />
+    <Param name="Units" val="height" valType="str" updates="constant" />
+    <Param name="color" val="black" valType="color" updates="constant" />
+    <Param name="colorSpace" val="rgb" valType="str" updates="constant" />
+    <Param name="Enable Escape" val="True" valType="bool" updates="constant" />
+    <Param name="Save csv file" val="False" valType="bool" updates="constant" />
+    <Param name="Save log file" val="False" valType="bool" updates="constant" />
+    <Param name="Save psydat file" val="False" valType="bool" updates="constant" />
+    <Param name="Resources" val="['audio/audio_check.wav']" valType="list" updates="constant" />
+    <Param name="Save wide csv file" val="True" valType="bool" updates="constant" />
+  </Settings>
+  <Routines>
+    <Routine name="screen_consent_overview">
+      <TextComponent name="screen_consent_overview_text" plugin="None">
+        <Param name="name" val="screen_consent_overview_text" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="text" val="ABOUT THE STUDY · 1/3&#10;&#10;• University course pilot: 15–20 minutes.&#10;• Complete screening and listen to a lesson.&#10;• Answer memory questions and give feedback.&#10;&#10;Press SPACE to read on." valType="str" updates="constant" />
+        <Param name="font" val="Arial" valType="str" updates="constant" />
+        <Param name="color" val="white" valType="color" updates="constant" />
+        <Param name="colorSpace" val="rgb" valType="str" updates="constant" />
+        <Param name="pos" val="(0, 0)" valType="list" updates="constant" />
+        <Param name="letterHeight" val="0.045" valType="code" updates="constant" />
+        <Param name="wrapWidth" val="1.0" valType="code" updates="constant" />
+        <Param name="units" val="height" valType="str" updates="constant" />
+        <Param name="opacity" val="1" valType="code" updates="constant" />
+        <Param name="ori" val="0" valType="code" updates="constant" />
+      </TextComponent>
+      <KeyboardComponent name="screen_consent_overview_key" plugin="None">
+        <Param name="name" val="screen_consent_overview_key" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="allowedKeys" val="['space']" valType="list" updates="constant" />
+        <Param name="store" val="last key" valType="str" updates="constant" />
+        <Param name="forceEndRoutine" val="True" valType="bool" updates="constant" />
+        <Param name="discard previous" val="True" valType="bool" updates="constant" />
+        <Param name="storeCorrect" val="False" valType="bool" updates="constant" />
+        <Param name="syncScreenRefresh" val="True" valType="bool" updates="constant" />
+      </KeyboardComponent>
+      <CodeComponent name="screen_consent_overview_code" plugin="None">
+        <Param name="name" val="screen_consent_overview_code" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="Code Type" val="Both" valType="str" updates="constant" />
+        <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Experiment" val="import uuid&#10;screen_state = {}" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Experiment" val="globalThis.screen_state = {};" valType="extendedCode" updates="constant" />
+        <Param name="Begin Routine" val="screen_consent_overview_text.alignText = 'left'&#10;" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Routine" val="screen_consent_overview_text.setAlignHoriz('left');&#10;" valType="extendedCode" updates="constant" />
+        <Param name="Each Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="Each JS Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="End Routine" val="" valType="extendedCode" updates="constant" />
+        <Param name="End JS Routine" val="" valType="extendedCode" updates="constant" />
+        <Param name="End Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" />
+      </CodeComponent>
+    </Routine>
+    <Routine name="screen_consent_privacy">
+      <TextComponent name="screen_consent_privacy_text" plugin="None">
+        <Param name="name" val="screen_consent_privacy_text" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="text" val="YOUR CHOICE &amp; PRIVACY · 2/3&#10;&#10;• Taking part is voluntary.&#10;• Stop anytime, without penalty: press Esc&#10;  or close the browser.&#10;• No names, birth dates, emails, or voice/video&#10;  recordings are requested.&#10;• Do not enter identifying details.&#10;&#10;Press SPACE to read on." valType="str" updates="constant" />
+        <Param name="font" val="Arial" valType="str" updates="constant" />
+        <Param name="color" val="white" valType="color" updates="constant" />
+        <Param name="colorSpace" val="rgb" valType="str" updates="constant" />
+        <Param name="pos" val="(0, 0)" valType="list" updates="constant" />
+        <Param name="letterHeight" val="0.045" valType="code" updates="constant" />
+        <Param name="wrapWidth" val="1.0" valType="code" updates="constant" />
+        <Param name="units" val="height" valType="str" updates="constant" />
+        <Param name="opacity" val="1" valType="code" updates="constant" />
+        <Param name="ori" val="0" valType="code" updates="constant" />
+      </TextComponent>
+      <KeyboardComponent name="screen_consent_privacy_key" plugin="None">
+        <Param name="name" val="screen_consent_privacy_key" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="allowedKeys" val="['space']" valType="list" updates="constant" />
+        <Param name="store" val="last key" valType="str" updates="constant" />
+        <Param name="forceEndRoutine" val="True" valType="bool" updates="constant" />
+        <Param name="discard previous" val="True" valType="bool" updates="constant" />
+        <Param name="storeCorrect" val="False" valType="bool" updates="constant" />
+        <Param name="syncScreenRefresh" val="True" valType="bool" updates="constant" />
+      </KeyboardComponent>
+      <CodeComponent name="screen_consent_privacy_code" plugin="None">
+        <Param name="name" val="screen_consent_privacy_code" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="Code Type" val="Both" valType="str" updates="constant" />
+        <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Routine" val="screen_consent_privacy_text.alignText = 'left'&#10;" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Routine" val="screen_consent_privacy_text.setAlignHoriz('left');&#10;" valType="extendedCode" updates="constant" />
+        <Param name="Each Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="Each JS Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="End Routine" val="" valType="extendedCode" updates="constant" />
+        <Param name="End JS Routine" val="" valType="extendedCode" updates="constant" />
+        <Param name="End Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" />
+      </CodeComponent>
+    </Routine>
+    <Routine name="screen_consent">
+      <TextComponent name="screen_consent_text" plugin="None">
+        <Param name="name" val="screen_consent_text" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="text" val="CONSENT · 3/3&#10;&#10;• Responses are used for course research by&#10;  the research team and authorised course staff.&#10;• After anonymous submission, we may be unable&#10;  to remove your individual responses.&#10;&#10;1 — I have read all pages and agree&#10;2 — I do not agree" valType="str" updates="constant" />
+        <Param name="font" val="Arial" valType="str" updates="constant" />
+        <Param name="color" val="white" valType="color" updates="constant" />
+        <Param name="colorSpace" val="rgb" valType="str" updates="constant" />
+        <Param name="pos" val="(0, 0)" valType="list" updates="constant" />
+        <Param name="letterHeight" val="0.045" valType="code" updates="constant" />
+        <Param name="wrapWidth" val="1.0" valType="code" updates="constant" />
+        <Param name="units" val="height" valType="str" updates="constant" />
+        <Param name="opacity" val="1" valType="code" updates="constant" />
+        <Param name="ori" val="0" valType="code" updates="constant" />
+      </TextComponent>
+      <KeyboardComponent name="screen_consent_key" plugin="None">
+        <Param name="name" val="screen_consent_key" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="allowedKeys" val="['1', '2']" valType="list" updates="constant" />
+        <Param name="store" val="last key" valType="str" updates="constant" />
+        <Param name="forceEndRoutine" val="True" valType="bool" updates="constant" />
+        <Param name="discard previous" val="True" valType="bool" updates="constant" />
+        <Param name="storeCorrect" val="False" valType="bool" updates="constant" />
+        <Param name="syncScreenRefresh" val="True" valType="bool" updates="constant" />
+      </KeyboardComponent>
+      <CodeComponent name="screen_consent_code" plugin="None">
+        <Param name="name" val="screen_consent_code" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="Code Type" val="Both" valType="str" updates="constant" />
+        <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Routine" val="screen_consent_text.alignText = 'left'&#10;" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Routine" val="screen_consent_text.setAlignHoriz('left');&#10;" valType="extendedCode" updates="constant" />
+        <Param name="Each Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="Each JS Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="End Routine" val="screen_state['consent'] = screen_consent_key.keys&#10;if screen_state['consent'] == '1':&#10;    screen_state['id'] = uuid.uuid4().hex&#10;    expInfo['participant'] = screen_state['id']&#10;    thisExp.addData('screen_id', screen_state['id'])&#10;    thisExp.addData('screen_consent', 'yes')&#10;if screen_state['consent'] in ['2']:&#10;    thisExp.abort()&#10;    visual.TextStim(win, text='Thank you. You have chosen not to participate.', height=0.045, wrapWidth=1.0, alignText='left').draw()&#10;    win.flip()&#10;    core.wait(2)&#10;    win.close()&#10;    core.quit()" valType="extendedCode" updates="constant" />
+        <Param name="End JS Routine" val="globalThis.screen_state[&quot;consent&quot;] = screen_consent_key.keys;&#10;if (globalThis.screen_state.consent === '1') {&#10;  globalThis.screen_state.id = (globalThis.crypto &amp;&amp; globalThis.crypto.randomUUID) ? globalThis.crypto.randomUUID() : Array.from({length: 32}, () =&gt; Math.floor(Math.random()*16).toString(16)).join('');&#10;  expInfo['participant'] = globalThis.screen_state.id;&#10;  psychoJS.experiment.addData('screen_id', globalThis.screen_state.id);&#10;  psychoJS.experiment.addData('screen_consent', 'yes');&#10;}&#10;if ([&quot;2&quot;].includes(globalThis.screen_state[&quot;consent&quot;])) {&#10;  return quitPsychoJS(&quot;Thank you. You have chosen not to participate.&quot;, false);&#10;}" valType="extendedCode" updates="constant" />
+        <Param name="End Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" />
+      </CodeComponent>
+    </Routine>
+    <Routine name="screen_age">
+      <TextComponent name="screen_age_text" plugin="None">
+        <Param name="name" val="screen_age_text" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="text" val="Are you 18 or older?&#10;&#10;1 — Yes&#10;2 — No" valType="str" updates="constant" />
+        <Param name="font" val="Arial" valType="str" updates="constant" />
+        <Param name="color" val="white" valType="color" updates="constant" />
+        <Param name="colorSpace" val="rgb" valType="str" updates="constant" />
+        <Param name="pos" val="(0, 0)" valType="list" updates="constant" />
+        <Param name="letterHeight" val="0.045" valType="code" updates="constant" />
+        <Param name="wrapWidth" val="1.0" valType="code" updates="constant" />
+        <Param name="units" val="height" valType="str" updates="constant" />
+        <Param name="opacity" val="1" valType="code" updates="constant" />
+        <Param name="ori" val="0" valType="code" updates="constant" />
+      </TextComponent>
+      <KeyboardComponent name="screen_age_key" plugin="None">
+        <Param name="name" val="screen_age_key" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="allowedKeys" val="['1', '2']" valType="list" updates="constant" />
+        <Param name="store" val="last key" valType="str" updates="constant" />
+        <Param name="forceEndRoutine" val="True" valType="bool" updates="constant" />
+        <Param name="discard previous" val="True" valType="bool" updates="constant" />
+        <Param name="storeCorrect" val="False" valType="bool" updates="constant" />
+        <Param name="syncScreenRefresh" val="True" valType="bool" updates="constant" />
+      </KeyboardComponent>
+      <CodeComponent name="screen_age_code" plugin="None">
+        <Param name="name" val="screen_age_code" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="Code Type" val="Both" valType="str" updates="constant" />
+        <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Routine" val="screen_age_text.alignText = 'left'&#10;" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Routine" val="screen_age_text.setAlignHoriz('left');&#10;" valType="extendedCode" updates="constant" />
+        <Param name="Each Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="Each JS Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="End Routine" val="screen_state['age'] = screen_age_key.keys&#10;thisExp.addData('screen_age', screen_age_key.keys)&#10;if screen_state['age'] in ['2']:&#10;    thisExp.abort()&#10;    visual.TextStim(win, text='Thank you for your interest. You cannot continue with this study.', height=0.045, wrapWidth=1.0, alignText='left').draw()&#10;    win.flip()&#10;    core.wait(2)&#10;    win.close()&#10;    core.quit()" valType="extendedCode" updates="constant" />
+        <Param name="End JS Routine" val="globalThis.screen_state[&quot;age&quot;] = screen_age_key.keys;&#10;psychoJS.experiment.addData('screen_age', screen_age_key.keys);&#10;if ([&quot;2&quot;].includes(globalThis.screen_state[&quot;age&quot;])) {&#10;  return quitPsychoJS(&quot;Thank you for your interest. You cannot continue with this study.&quot;, false);&#10;}" valType="extendedCode" updates="constant" />
+        <Param name="End Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" />
+      </CodeComponent>
+    </Routine>
+    <Routine name="screen_student">
+      <TextComponent name="screen_student_text" plugin="None">
+        <Param name="name" val="screen_student_text" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="text" val="Are you currently a student?&#10;&#10;1 — Yes&#10;2 — No" valType="str" updates="constant" />
+        <Param name="font" val="Arial" valType="str" updates="constant" />
+        <Param name="color" val="white" valType="color" updates="constant" />
+        <Param name="colorSpace" val="rgb" valType="str" updates="constant" />
+        <Param name="pos" val="(0, 0)" valType="list" updates="constant" />
+        <Param name="letterHeight" val="0.045" valType="code" updates="constant" />
+        <Param name="wrapWidth" val="1.0" valType="code" updates="constant" />
+        <Param name="units" val="height" valType="str" updates="constant" />
+        <Param name="opacity" val="1" valType="code" updates="constant" />
+        <Param name="ori" val="0" valType="code" updates="constant" />
+      </TextComponent>
+      <KeyboardComponent name="screen_student_key" plugin="None">
+        <Param name="name" val="screen_student_key" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="allowedKeys" val="['1', '2']" valType="list" updates="constant" />
+        <Param name="store" val="last key" valType="str" updates="constant" />
+        <Param name="forceEndRoutine" val="True" valType="bool" updates="constant" />
+        <Param name="discard previous" val="True" valType="bool" updates="constant" />
+        <Param name="storeCorrect" val="False" valType="bool" updates="constant" />
+        <Param name="syncScreenRefresh" val="True" valType="bool" updates="constant" />
+      </KeyboardComponent>
+      <CodeComponent name="screen_student_code" plugin="None">
+        <Param name="name" val="screen_student_code" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="Code Type" val="Both" valType="str" updates="constant" />
+        <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Routine" val="screen_student_text.alignText = 'left'&#10;" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Routine" val="screen_student_text.setAlignHoriz('left');&#10;" valType="extendedCode" updates="constant" />
+        <Param name="Each Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="Each JS Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="End Routine" val="screen_state['student_status'] = screen_student_key.keys&#10;thisExp.addData('screen_student_status', screen_student_key.keys)" valType="extendedCode" updates="constant" />
+        <Param name="End JS Routine" val="globalThis.screen_state[&quot;student_status&quot;] = screen_student_key.keys;&#10;psychoJS.experiment.addData('screen_student_status', screen_student_key.keys);" valType="extendedCode" updates="constant" />
+        <Param name="End Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" />
+      </CodeComponent>
+    </Routine>
+    <Routine name="screen_hearing">
+      <TextComponent name="screen_hearing_text" plugin="None">
+        <Param name="name" val="screen_hearing_text" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="text" val="Can you hear spoken English clearly enough?&#10;&#10;Use your current equipment and usual hearing aids.&#10;&#10;1 — Yes&#10;2 — No / not sure" valType="str" updates="constant" />
+        <Param name="font" val="Arial" valType="str" updates="constant" />
+        <Param name="color" val="white" valType="color" updates="constant" />
+        <Param name="colorSpace" val="rgb" valType="str" updates="constant" />
+        <Param name="pos" val="(0, 0)" valType="list" updates="constant" />
+        <Param name="letterHeight" val="0.045" valType="code" updates="constant" />
+        <Param name="wrapWidth" val="1.0" valType="code" updates="constant" />
+        <Param name="units" val="height" valType="str" updates="constant" />
+        <Param name="opacity" val="1" valType="code" updates="constant" />
+        <Param name="ori" val="0" valType="code" updates="constant" />
+      </TextComponent>
+      <KeyboardComponent name="screen_hearing_key" plugin="None">
+        <Param name="name" val="screen_hearing_key" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="allowedKeys" val="['1', '2']" valType="list" updates="constant" />
+        <Param name="store" val="last key" valType="str" updates="constant" />
+        <Param name="forceEndRoutine" val="True" valType="bool" updates="constant" />
+        <Param name="discard previous" val="True" valType="bool" updates="constant" />
+        <Param name="storeCorrect" val="False" valType="bool" updates="constant" />
+        <Param name="syncScreenRefresh" val="True" valType="bool" updates="constant" />
+      </KeyboardComponent>
+      <CodeComponent name="screen_hearing_code" plugin="None">
+        <Param name="name" val="screen_hearing_code" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="Code Type" val="Both" valType="str" updates="constant" />
+        <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Routine" val="screen_hearing_text.alignText = 'left'&#10;" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Routine" val="screen_hearing_text.setAlignHoriz('left');&#10;" valType="extendedCode" updates="constant" />
+        <Param name="Each Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="Each JS Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="End Routine" val="screen_state['hearing'] = screen_hearing_key.keys&#10;thisExp.addData('screen_hearing', screen_hearing_key.keys)&#10;if screen_state['hearing'] in ['2']:&#10;    thisExp.abort()&#10;    visual.TextStim(win, text='Thank you for your interest. You cannot continue with this study.', height=0.045, wrapWidth=1.0, alignText='left').draw()&#10;    win.flip()&#10;    core.wait(2)&#10;    win.close()&#10;    core.quit()" valType="extendedCode" updates="constant" />
+        <Param name="End JS Routine" val="globalThis.screen_state[&quot;hearing&quot;] = screen_hearing_key.keys;&#10;psychoJS.experiment.addData('screen_hearing', screen_hearing_key.keys);&#10;if ([&quot;2&quot;].includes(globalThis.screen_state[&quot;hearing&quot;])) {&#10;  return quitPsychoJS(&quot;Thank you for your interest. You cannot continue with this study.&quot;, false);&#10;}" valType="extendedCode" updates="constant" />
+        <Param name="End Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" />
+      </CodeComponent>
+    </Routine>
+    <Routine name="screen_maasai_mara">
+      <TextComponent name="screen_maasai_mara_text" plugin="None">
+        <Param name="name" val="screen_maasai_mara_text" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="text" val="Before this study, how familiar were you with&#10;Maasai Mara National Reserve, Kenya?&#10;&#10;1 — Not at all&#10;2 — Slightly&#10;3 — Moderately&#10;4 — Very&#10;5 — Extremely" valType="str" updates="constant" />
+        <Param name="font" val="Arial" valType="str" updates="constant" />
+        <Param name="color" val="white" valType="color" updates="constant" />
+        <Param name="colorSpace" val="rgb" valType="str" updates="constant" />
+        <Param name="pos" val="(0, 0)" valType="list" updates="constant" />
+        <Param name="letterHeight" val="0.045" valType="code" updates="constant" />
+        <Param name="wrapWidth" val="1.0" valType="code" updates="constant" />
+        <Param name="units" val="height" valType="str" updates="constant" />
+        <Param name="opacity" val="1" valType="code" updates="constant" />
+        <Param name="ori" val="0" valType="code" updates="constant" />
+      </TextComponent>
+      <KeyboardComponent name="screen_maasai_mara_key" plugin="None">
+        <Param name="name" val="screen_maasai_mara_key" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="allowedKeys" val="['1', '2', '3', '4', '5']" valType="list" updates="constant" />
+        <Param name="store" val="last key" valType="str" updates="constant" />
+        <Param name="forceEndRoutine" val="True" valType="bool" updates="constant" />
+        <Param name="discard previous" val="True" valType="bool" updates="constant" />
+        <Param name="storeCorrect" val="False" valType="bool" updates="constant" />
+        <Param name="syncScreenRefresh" val="True" valType="bool" updates="constant" />
+      </KeyboardComponent>
+      <CodeComponent name="screen_maasai_mara_code" plugin="None">
+        <Param name="name" val="screen_maasai_mara_code" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="Code Type" val="Both" valType="str" updates="constant" />
+        <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Routine" val="screen_maasai_mara_text.alignText = 'left'&#10;" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Routine" val="screen_maasai_mara_text.setAlignHoriz('left');&#10;" valType="extendedCode" updates="constant" />
+        <Param name="Each Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="Each JS Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="End Routine" val="screen_state['maasai_mara_familiarity'] = screen_maasai_mara_key.keys&#10;thisExp.addData('screen_maasai_mara_familiarity', screen_maasai_mara_key.keys)&#10;if screen_state['maasai_mara_familiarity'] in ['4', '5']:&#10;    thisExp.abort()&#10;    visual.TextStim(win, text='Thank you for your interest. You cannot continue with this study.', height=0.045, wrapWidth=1.0, alignText='left').draw()&#10;    win.flip()&#10;    core.wait(2)&#10;    win.close()&#10;    core.quit()" valType="extendedCode" updates="constant" />
+        <Param name="End JS Routine" val="globalThis.screen_state[&quot;maasai_mara_familiarity&quot;] = screen_maasai_mara_key.keys;&#10;psychoJS.experiment.addData('screen_maasai_mara_familiarity', screen_maasai_mara_key.keys);&#10;if ([&quot;4&quot;, &quot;5&quot;].includes(globalThis.screen_state[&quot;maasai_mara_familiarity&quot;])) {&#10;  return quitPsychoJS(&quot;Thank you for your interest. You cannot continue with this study.&quot;, false);&#10;}" valType="extendedCode" updates="constant" />
+        <Param name="End Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" />
+      </CodeComponent>
+    </Routine>
+    <Routine name="screen_maasai_mara_study">
+      <TextComponent name="screen_maasai_mara_study_text" plugin="None">
+        <Param name="name" val="screen_maasai_mara_study_text" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="text" val="Have you studied or learned about&#10;Maasai Mara National Reserve in detail?&#10;&#10;1 — Yes&#10;2 — No&#10;3 — Not sure" valType="str" updates="constant" />
+        <Param name="font" val="Arial" valType="str" updates="constant" />
+        <Param name="color" val="white" valType="color" updates="constant" />
+        <Param name="colorSpace" val="rgb" valType="str" updates="constant" />
+        <Param name="pos" val="(0, 0)" valType="list" updates="constant" />
+        <Param name="letterHeight" val="0.045" valType="code" updates="constant" />
+        <Param name="wrapWidth" val="1.0" valType="code" updates="constant" />
+        <Param name="units" val="height" valType="str" updates="constant" />
+        <Param name="opacity" val="1" valType="code" updates="constant" />
+        <Param name="ori" val="0" valType="code" updates="constant" />
+      </TextComponent>
+      <KeyboardComponent name="screen_maasai_mara_study_key" plugin="None">
+        <Param name="name" val="screen_maasai_mara_study_key" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="allowedKeys" val="['1', '2', '3']" valType="list" updates="constant" />
+        <Param name="store" val="last key" valType="str" updates="constant" />
+        <Param name="forceEndRoutine" val="True" valType="bool" updates="constant" />
+        <Param name="discard previous" val="True" valType="bool" updates="constant" />
+        <Param name="storeCorrect" val="False" valType="bool" updates="constant" />
+        <Param name="syncScreenRefresh" val="True" valType="bool" updates="constant" />
+      </KeyboardComponent>
+      <CodeComponent name="screen_maasai_mara_study_code" plugin="None">
+        <Param name="name" val="screen_maasai_mara_study_code" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="Code Type" val="Both" valType="str" updates="constant" />
+        <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Routine" val="screen_maasai_mara_study_text.alignText = 'left'&#10;" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Routine" val="screen_maasai_mara_study_text.setAlignHoriz('left');&#10;" valType="extendedCode" updates="constant" />
+        <Param name="Each Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="Each JS Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="End Routine" val="screen_state['maasai_mara_study'] = screen_maasai_mara_study_key.keys&#10;thisExp.addData('screen_maasai_mara_study', screen_maasai_mara_study_key.keys)&#10;if screen_state['maasai_mara_study'] in ['1']:&#10;    thisExp.abort()&#10;    visual.TextStim(win, text='Thank you for your interest. You cannot continue with this study.', height=0.045, wrapWidth=1.0, alignText='left').draw()&#10;    win.flip()&#10;    core.wait(2)&#10;    win.close()&#10;    core.quit()" valType="extendedCode" updates="constant" />
+        <Param name="End JS Routine" val="globalThis.screen_state[&quot;maasai_mara_study&quot;] = screen_maasai_mara_study_key.keys;&#10;psychoJS.experiment.addData('screen_maasai_mara_study', screen_maasai_mara_study_key.keys);&#10;if ([&quot;1&quot;].includes(globalThis.screen_state[&quot;maasai_mara_study&quot;])) {&#10;  return quitPsychoJS(&quot;Thank you for your interest. You cannot continue with this study.&quot;, false);&#10;}" valType="extendedCode" updates="constant" />
+        <Param name="End Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" />
+      </CodeComponent>
+    </Routine>
+    <Routine name="screen_english">
+      <TextComponent name="screen_english_text" plugin="None">
+        <Param name="name" val="screen_english_text" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="text" val="What is your English level?&#10;&#10;1 — Basic (A1–A2)&#10;2 — Intermediate (B1–B2)&#10;3 — Advanced (C1–C2 / native)" valType="str" updates="constant" />
+        <Param name="font" val="Arial" valType="str" updates="constant" />
+        <Param name="color" val="white" valType="color" updates="constant" />
+        <Param name="colorSpace" val="rgb" valType="str" updates="constant" />
+        <Param name="pos" val="(0, 0)" valType="list" updates="constant" />
+        <Param name="letterHeight" val="0.045" valType="code" updates="constant" />
+        <Param name="wrapWidth" val="1.0" valType="code" updates="constant" />
+        <Param name="units" val="height" valType="str" updates="constant" />
+        <Param name="opacity" val="1" valType="code" updates="constant" />
+        <Param name="ori" val="0" valType="code" updates="constant" />
+      </TextComponent>
+      <KeyboardComponent name="screen_english_key" plugin="None">
+        <Param name="name" val="screen_english_key" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="allowedKeys" val="['1', '2', '3']" valType="list" updates="constant" />
+        <Param name="store" val="last key" valType="str" updates="constant" />
+        <Param name="forceEndRoutine" val="True" valType="bool" updates="constant" />
+        <Param name="discard previous" val="True" valType="bool" updates="constant" />
+        <Param name="storeCorrect" val="False" valType="bool" updates="constant" />
+        <Param name="syncScreenRefresh" val="True" valType="bool" updates="constant" />
+      </KeyboardComponent>
+      <CodeComponent name="screen_english_code" plugin="None">
+        <Param name="name" val="screen_english_code" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="Code Type" val="Both" valType="str" updates="constant" />
+        <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Routine" val="screen_english_text.alignText = 'left'&#10;" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Routine" val="screen_english_text.setAlignHoriz('left');&#10;" valType="extendedCode" updates="constant" />
+        <Param name="Each Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="Each JS Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="End Routine" val="screen_state['english_level3'] = screen_english_key.keys&#10;thisExp.addData('screen_english_level3', screen_english_key.keys)" valType="extendedCode" updates="constant" />
+        <Param name="End JS Routine" val="globalThis.screen_state[&quot;english_level3&quot;] = screen_english_key.keys;&#10;psychoJS.experiment.addData('screen_english_level3', screen_english_key.keys);" valType="extendedCode" updates="constant" />
+        <Param name="End Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" />
+      </CodeComponent>
+    </Routine>
+    <Routine name="screen_ai">
+      <TextComponent name="screen_ai_text" plugin="None">
+        <Param name="name" val="screen_ai_text" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="text" val="How familiar are you with AI-generated voices?&#10;&#10;1 — Not at all&#10;2 — Slightly&#10;3 — Moderately&#10;4 — Very&#10;5 — Extremely" valType="str" updates="constant" />
+        <Param name="font" val="Arial" valType="str" updates="constant" />
+        <Param name="color" val="white" valType="color" updates="constant" />
+        <Param name="colorSpace" val="rgb" valType="str" updates="constant" />
+        <Param name="pos" val="(0, 0)" valType="list" updates="constant" />
+        <Param name="letterHeight" val="0.045" valType="code" updates="constant" />
+        <Param name="wrapWidth" val="1.0" valType="code" updates="constant" />
+        <Param name="units" val="height" valType="str" updates="constant" />
+        <Param name="opacity" val="1" valType="code" updates="constant" />
+        <Param name="ori" val="0" valType="code" updates="constant" />
+      </TextComponent>
+      <KeyboardComponent name="screen_ai_key" plugin="None">
+        <Param name="name" val="screen_ai_key" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="allowedKeys" val="['1', '2', '3', '4', '5']" valType="list" updates="constant" />
+        <Param name="store" val="last key" valType="str" updates="constant" />
+        <Param name="forceEndRoutine" val="True" valType="bool" updates="constant" />
+        <Param name="discard previous" val="True" valType="bool" updates="constant" />
+        <Param name="storeCorrect" val="False" valType="bool" updates="constant" />
+        <Param name="syncScreenRefresh" val="True" valType="bool" updates="constant" />
+      </KeyboardComponent>
+      <CodeComponent name="screen_ai_code" plugin="None">
+        <Param name="name" val="screen_ai_code" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="Code Type" val="Both" valType="str" updates="constant" />
+        <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Routine" val="screen_ai_text.alignText = 'left'&#10;" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Routine" val="screen_ai_text.setAlignHoriz('left');&#10;" valType="extendedCode" updates="constant" />
+        <Param name="Each Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="Each JS Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="End Routine" val="screen_state['ai_familiarity'] = screen_ai_key.keys&#10;thisExp.addData('screen_ai_familiarity', screen_ai_key.keys)" valType="extendedCode" updates="constant" />
+        <Param name="End JS Routine" val="globalThis.screen_state[&quot;ai_familiarity&quot;] = screen_ai_key.keys;&#10;psychoJS.experiment.addData('screen_ai_familiarity', screen_ai_key.keys);" valType="extendedCode" updates="constant" />
+        <Param name="End Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" />
+      </CodeComponent>
+    </Routine>
+    <Routine name="screen_audio_intro">
+      <TextComponent name="screen_audio_intro_text" plugin="None">
+        <Param name="name" val="screen_audio_intro_text" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="text" val="SOUND CHECK&#10;&#10;• Set a comfortable volume.&#10;• Use headphones if available.&#10;• Listen for one word.&#10;&#10;This checks sound, not English ability.&#10;&#10;Press SPACE when ready." valType="str" updates="constant" />
+        <Param name="font" val="Arial" valType="str" updates="constant" />
+        <Param name="color" val="white" valType="color" updates="constant" />
+        <Param name="colorSpace" val="rgb" valType="str" updates="constant" />
+        <Param name="pos" val="(0, 0)" valType="list" updates="constant" />
+        <Param name="letterHeight" val="0.045" valType="code" updates="constant" />
+        <Param name="wrapWidth" val="1.0" valType="code" updates="constant" />
+        <Param name="units" val="height" valType="str" updates="constant" />
+        <Param name="opacity" val="1" valType="code" updates="constant" />
+        <Param name="ori" val="0" valType="code" updates="constant" />
+      </TextComponent>
+      <KeyboardComponent name="screen_audio_intro_key" plugin="None">
+        <Param name="name" val="screen_audio_intro_key" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="allowedKeys" val="['space']" valType="list" updates="constant" />
+        <Param name="store" val="last key" valType="str" updates="constant" />
+        <Param name="forceEndRoutine" val="True" valType="bool" updates="constant" />
+        <Param name="discard previous" val="True" valType="bool" updates="constant" />
+        <Param name="storeCorrect" val="False" valType="bool" updates="constant" />
+        <Param name="syncScreenRefresh" val="True" valType="bool" updates="constant" />
+      </KeyboardComponent>
+      <CodeComponent name="screen_audio_intro_code" plugin="None">
+        <Param name="name" val="screen_audio_intro_code" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="Code Type" val="Both" valType="str" updates="constant" />
+        <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Routine" val="screen_audio_intro_text.alignText = 'left'&#10;" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Routine" val="screen_audio_intro_text.setAlignHoriz('left');&#10;" valType="extendedCode" updates="constant" />
+        <Param name="Each Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="Each JS Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="End Routine" val="" valType="extendedCode" updates="constant" />
+        <Param name="End JS Routine" val="" valType="extendedCode" updates="constant" />
+        <Param name="End Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" />
+      </CodeComponent>
+    </Routine>
+    <Routine name="screen_audio_play">
+      <TextComponent name="screen_audio_play_text" plugin="None">
+        <Param name="name" val="screen_audio_play_text" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="1.682" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="text" val="Listen to the word." valType="str" updates="constant" />
+        <Param name="font" val="Arial" valType="str" updates="constant" />
+        <Param name="color" val="white" valType="color" updates="constant" />
+        <Param name="colorSpace" val="rgb" valType="str" updates="constant" />
+        <Param name="pos" val="(0, 0)" valType="list" updates="constant" />
+        <Param name="letterHeight" val="0.045" valType="code" updates="constant" />
+        <Param name="wrapWidth" val="1.0" valType="code" updates="constant" />
+        <Param name="units" val="height" valType="str" updates="constant" />
+        <Param name="opacity" val="1" valType="code" updates="constant" />
+        <Param name="ori" val="0" valType="code" updates="constant" />
+      </TextComponent>
+      <SoundComponent name="screen_audio_play_audio" plugin="None">
+        <Param name="name" val="screen_audio_play_audio" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0.7" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="0.982" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="sound" val="audio/audio_check.wav" valType="str" updates="constant" />
+        <Param name="volume" val="1" valType="code" updates="constant" />
+        <Param name="forceEndRoutine" val="False" valType="bool" updates="constant" />
+        <Param name="syncScreenRefresh" val="True" valType="bool" updates="constant" />
+      </SoundComponent>
+      <CodeComponent name="screen_audio_play_code" plugin="None">
+        <Param name="name" val="screen_audio_play_code" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="Code Type" val="Both" valType="str" updates="constant" />
+        <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Routine" val="screen_audio_play_text.alignText = 'left'&#10;" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Routine" val="screen_audio_play_text.setAlignHoriz('left');&#10;" valType="extendedCode" updates="constant" />
+        <Param name="Each Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="Each JS Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="End Routine" val="" valType="extendedCode" updates="constant" />
+        <Param name="End JS Routine" val="" valType="extendedCode" updates="constant" />
+        <Param name="End Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" />
+      </CodeComponent>
+    </Routine>
+    <Routine name="screen_audio_answer">
+      <TextComponent name="screen_audio_answer_text" plugin="None">
+        <Param name="name" val="screen_audio_answer_text" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="text" val="Which word did you hear?&#10;&#10;1 — Apple&#10;2 — Orange&#10;3 — Banana&#10;4 — I could not hear it" valType="str" updates="constant" />
+        <Param name="font" val="Arial" valType="str" updates="constant" />
+        <Param name="color" val="white" valType="color" updates="constant" />
+        <Param name="colorSpace" val="rgb" valType="str" updates="constant" />
+        <Param name="pos" val="(0, 0)" valType="list" updates="constant" />
+        <Param name="letterHeight" val="0.045" valType="code" updates="constant" />
+        <Param name="wrapWidth" val="1.0" valType="code" updates="constant" />
+        <Param name="units" val="height" valType="str" updates="constant" />
+        <Param name="opacity" val="1" valType="code" updates="constant" />
+        <Param name="ori" val="0" valType="code" updates="constant" />
+      </TextComponent>
+      <KeyboardComponent name="screen_audio_answer_key" plugin="None">
+        <Param name="name" val="screen_audio_answer_key" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="allowedKeys" val="['1', '2', '3', '4']" valType="list" updates="constant" />
+        <Param name="store" val="last key" valType="str" updates="constant" />
+        <Param name="forceEndRoutine" val="True" valType="bool" updates="constant" />
+        <Param name="discard previous" val="True" valType="bool" updates="constant" />
+        <Param name="storeCorrect" val="False" valType="bool" updates="constant" />
+        <Param name="syncScreenRefresh" val="True" valType="bool" updates="constant" />
+      </KeyboardComponent>
+      <CodeComponent name="screen_audio_answer_code" plugin="None">
+        <Param name="name" val="screen_audio_answer_code" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="Code Type" val="Both" valType="str" updates="constant" />
+        <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Routine" val="screen_audio_answer_text.alignText = 'left'&#10;" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Routine" val="screen_audio_answer_text.setAlignHoriz('left');&#10;" valType="extendedCode" updates="constant" />
+        <Param name="Each Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="Each JS Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="End Routine" val="screen_state['audio_answer'] = screen_audio_answer_key.keys&#10;thisExp.addData('screen_audio_answer', screen_audio_answer_key.keys)" valType="extendedCode" updates="constant" />
+        <Param name="End JS Routine" val="globalThis.screen_state[&quot;audio_answer&quot;] = screen_audio_answer_key.keys;&#10;psychoJS.experiment.addData('screen_audio_answer', screen_audio_answer_key.keys);" valType="extendedCode" updates="constant" />
+        <Param name="End Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" />
+      </CodeComponent>
+    </Routine>
+    <Routine name="screen_audio_retry_intro">
+      <TextComponent name="screen_audio_retry_intro_text" plugin="None">
+        <Param name="name" val="screen_audio_retry_intro_text" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="condition" valType="str" updates="constant" />
+        <Param name="startVal" val="screen_state['audio_answer'] != '1'" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="text" val="LET'S TRY ONCE MORE&#10;&#10;• Check your audio output and headphones.&#10;• Adjust the volume.&#10;&#10;Press SPACE to replay the word." valType="str" updates="constant" />
+        <Param name="font" val="Arial" valType="str" updates="constant" />
+        <Param name="color" val="white" valType="color" updates="constant" />
+        <Param name="colorSpace" val="rgb" valType="str" updates="constant" />
+        <Param name="pos" val="(0, 0)" valType="list" updates="constant" />
+        <Param name="letterHeight" val="0.045" valType="code" updates="constant" />
+        <Param name="wrapWidth" val="1.0" valType="code" updates="constant" />
+        <Param name="units" val="height" valType="str" updates="constant" />
+        <Param name="opacity" val="1" valType="code" updates="constant" />
+        <Param name="ori" val="0" valType="code" updates="constant" />
+      </TextComponent>
+      <KeyboardComponent name="screen_audio_retry_intro_key" plugin="None">
+        <Param name="name" val="screen_audio_retry_intro_key" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="condition" valType="str" updates="constant" />
+        <Param name="startVal" val="screen_state['audio_answer'] != '1'" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="allowedKeys" val="['space']" valType="list" updates="constant" />
+        <Param name="store" val="last key" valType="str" updates="constant" />
+        <Param name="forceEndRoutine" val="True" valType="bool" updates="constant" />
+        <Param name="discard previous" val="True" valType="bool" updates="constant" />
+        <Param name="storeCorrect" val="False" valType="bool" updates="constant" />
+        <Param name="syncScreenRefresh" val="True" valType="bool" updates="constant" />
+      </KeyboardComponent>
+      <CodeComponent name="screen_audio_retry_intro_code" plugin="None">
+        <Param name="name" val="screen_audio_retry_intro_code" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="Code Type" val="Both" valType="str" updates="constant" />
+        <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Routine" val="screen_audio_retry_intro_text.alignText = 'left'&#10;if screen_state.get('audio_answer') == '1':&#10;    continueRoutine = False" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Routine" val="screen_audio_retry_intro_text.setAlignHoriz('left');&#10;if (globalThis.screen_state.audio_answer === '1') { continueRoutine = false; }" valType="extendedCode" updates="constant" />
+        <Param name="Each Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="Each JS Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="End Routine" val="" valType="extendedCode" updates="constant" />
+        <Param name="End JS Routine" val="" valType="extendedCode" updates="constant" />
+        <Param name="End Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" />
+      </CodeComponent>
+    </Routine>
+    <Routine name="screen_audio_retry_play">
+      <TextComponent name="screen_audio_retry_play_text" plugin="None">
+        <Param name="name" val="screen_audio_retry_play_text" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="condition" valType="str" updates="constant" />
+        <Param name="startVal" val="screen_state['audio_answer'] != '1'" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="1.682" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="text" val="Listen to the word." valType="str" updates="constant" />
+        <Param name="font" val="Arial" valType="str" updates="constant" />
+        <Param name="color" val="white" valType="color" updates="constant" />
+        <Param name="colorSpace" val="rgb" valType="str" updates="constant" />
+        <Param name="pos" val="(0, 0)" valType="list" updates="constant" />
+        <Param name="letterHeight" val="0.045" valType="code" updates="constant" />
+        <Param name="wrapWidth" val="1.0" valType="code" updates="constant" />
+        <Param name="units" val="height" valType="str" updates="constant" />
+        <Param name="opacity" val="1" valType="code" updates="constant" />
+        <Param name="ori" val="0" valType="code" updates="constant" />
+      </TextComponent>
+      <SoundComponent name="screen_audio_retry_play_audio" plugin="None">
+        <Param name="name" val="screen_audio_retry_play_audio" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="condition" valType="str" updates="constant" />
+        <Param name="startVal" val="(screen_state['audio_answer'] != '1') * (t &gt;= 0.7)" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="0.982" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="sound" val="audio/audio_check.wav" valType="str" updates="constant" />
+        <Param name="volume" val="1" valType="code" updates="constant" />
+        <Param name="forceEndRoutine" val="False" valType="bool" updates="constant" />
+        <Param name="syncScreenRefresh" val="True" valType="bool" updates="constant" />
+      </SoundComponent>
+      <CodeComponent name="screen_audio_retry_play_code" plugin="None">
+        <Param name="name" val="screen_audio_retry_play_code" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="Code Type" val="Both" valType="str" updates="constant" />
+        <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Routine" val="screen_audio_retry_play_text.alignText = 'left'&#10;if screen_state.get('audio_answer') == '1':&#10;    continueRoutine = False" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Routine" val="screen_audio_retry_play_text.setAlignHoriz('left');&#10;if (globalThis.screen_state.audio_answer === '1') { continueRoutine = false; }" valType="extendedCode" updates="constant" />
+        <Param name="Each Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="Each JS Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="End Routine" val="" valType="extendedCode" updates="constant" />
+        <Param name="End JS Routine" val="" valType="extendedCode" updates="constant" />
+        <Param name="End Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" />
+      </CodeComponent>
+    </Routine>
+    <Routine name="screen_audio_retry_answer">
+      <TextComponent name="screen_audio_retry_answer_text" plugin="None">
+        <Param name="name" val="screen_audio_retry_answer_text" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="condition" valType="str" updates="constant" />
+        <Param name="startVal" val="screen_state['audio_answer'] != '1'" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="text" val="Which word did you hear?&#10;&#10;1 — Apple&#10;2 — Orange&#10;3 — Banana&#10;4 — I could not hear it" valType="str" updates="constant" />
+        <Param name="font" val="Arial" valType="str" updates="constant" />
+        <Param name="color" val="white" valType="color" updates="constant" />
+        <Param name="colorSpace" val="rgb" valType="str" updates="constant" />
+        <Param name="pos" val="(0, 0)" valType="list" updates="constant" />
+        <Param name="letterHeight" val="0.045" valType="code" updates="constant" />
+        <Param name="wrapWidth" val="1.0" valType="code" updates="constant" />
+        <Param name="units" val="height" valType="str" updates="constant" />
+        <Param name="opacity" val="1" valType="code" updates="constant" />
+        <Param name="ori" val="0" valType="code" updates="constant" />
+      </TextComponent>
+      <KeyboardComponent name="screen_audio_retry_answer_key" plugin="None">
+        <Param name="name" val="screen_audio_retry_answer_key" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="condition" valType="str" updates="constant" />
+        <Param name="startVal" val="screen_state['audio_answer'] != '1'" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="allowedKeys" val="['1', '2', '3', '4']" valType="list" updates="constant" />
+        <Param name="store" val="last key" valType="str" updates="constant" />
+        <Param name="forceEndRoutine" val="True" valType="bool" updates="constant" />
+        <Param name="discard previous" val="True" valType="bool" updates="constant" />
+        <Param name="storeCorrect" val="False" valType="bool" updates="constant" />
+        <Param name="syncScreenRefresh" val="True" valType="bool" updates="constant" />
+      </KeyboardComponent>
+      <CodeComponent name="screen_audio_retry_answer_code" plugin="None">
+        <Param name="name" val="screen_audio_retry_answer_code" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="Code Type" val="Both" valType="str" updates="constant" />
+        <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Routine" val="screen_audio_retry_answer_text.alignText = 'left'&#10;if screen_state.get('audio_answer') == '1':&#10;    continueRoutine = False" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Routine" val="screen_audio_retry_answer_text.setAlignHoriz('left');&#10;if (globalThis.screen_state.audio_answer === '1') { continueRoutine = false; }" valType="extendedCode" updates="constant" />
+        <Param name="Each Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="Each JS Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="End Routine" val="if screen_state.get('audio_answer') != '1':&#10;    screen_state['audio_retry_answer'] = screen_audio_retry_answer_key.keys&#10;    thisExp.addData('screen_audio_retry_answer', screen_audio_retry_answer_key.keys)" valType="extendedCode" updates="constant" />
+        <Param name="End JS Routine" val="if (globalThis.screen_state.audio_answer !== '1') {&#10;  globalThis.screen_state[&quot;audio_retry_answer&quot;] = screen_audio_retry_answer_key.keys;&#10;  psychoJS.experiment.addData('screen_audio_retry_answer', screen_audio_retry_answer_key.keys);&#10;}" valType="extendedCode" updates="constant" />
+        <Param name="End Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" />
+      </CodeComponent>
+    </Routine>
+    <Routine name="screen_instructions_audio">
+      <TextComponent name="screen_instructions_audio_text" plugin="None">
+        <Param name="name" val="screen_instructions_audio_text" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="text" val="THE LESSON · 1/2&#10;&#10;• Listen once to an English lesson.&#10;  Length: about 3 minutes 14 seconds.&#10;• Topic: Maasai Mara National Reserve.&#10;• Focus on the audio.&#10;• Do not take notes, replay, switch tabs&#10;  or use other resources.&#10;&#10;Press SPACE to read on." valType="str" updates="constant" />
+        <Param name="font" val="Arial" valType="str" updates="constant" />
+        <Param name="color" val="white" valType="color" updates="constant" />
+        <Param name="colorSpace" val="rgb" valType="str" updates="constant" />
+        <Param name="pos" val="(0, 0)" valType="list" updates="constant" />
+        <Param name="letterHeight" val="0.045" valType="code" updates="constant" />
+        <Param name="wrapWidth" val="1.0" valType="code" updates="constant" />
+        <Param name="units" val="height" valType="str" updates="constant" />
+        <Param name="opacity" val="1" valType="code" updates="constant" />
+        <Param name="ori" val="0" valType="code" updates="constant" />
+      </TextComponent>
+      <KeyboardComponent name="screen_instructions_audio_key" plugin="None">
+        <Param name="name" val="screen_instructions_audio_key" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="allowedKeys" val="['space']" valType="list" updates="constant" />
+        <Param name="store" val="last key" valType="str" updates="constant" />
+        <Param name="forceEndRoutine" val="True" valType="bool" updates="constant" />
+        <Param name="discard previous" val="True" valType="bool" updates="constant" />
+        <Param name="storeCorrect" val="False" valType="bool" updates="constant" />
+        <Param name="syncScreenRefresh" val="True" valType="bool" updates="constant" />
+      </KeyboardComponent>
+      <CodeComponent name="screen_instructions_audio_code" plugin="None">
+        <Param name="name" val="screen_instructions_audio_code" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="Code Type" val="Both" valType="str" updates="constant" />
+        <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Routine" val="screen_instructions_audio_text.alignText = 'left'&#10;if screen_state.get('audio_answer') != '1' and screen_state.get('audio_retry_answer') != '1':&#10;    thisExp.abort()&#10;    visual.TextStim(win, text='Thank you for your interest. You cannot continue with this study.', height=0.045, wrapWidth=1.0, alignText='left').draw()&#10;    win.flip()&#10;    core.wait(2)&#10;    win.close()&#10;    core.quit()&#10;screen_state['eligible'] = True&#10;thisExp.addData('screen_eligible', 1)&#10;thisExp.addData('screen_audio_pass', 1)&#10;thisExp.addData('screen_id', screen_state['id'])" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Routine" val="screen_instructions_audio_text.setAlignHoriz('left');&#10;if (globalThis.screen_state.audio_answer !== '1' &amp;&amp; globalThis.screen_state.audio_retry_answer !== '1') { return quitPsychoJS('Thank you for your interest. You cannot continue with this study.', false); }&#10;globalThis.screen_state.eligible = true;&#10;psychoJS.experiment.addData('screen_eligible', 1);&#10;psychoJS.experiment.addData('screen_audio_pass', 1);&#10;psychoJS.experiment.addData('screen_id', globalThis.screen_state.id);" valType="extendedCode" updates="constant" />
+        <Param name="Each Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="Each JS Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="End Routine" val="" valType="extendedCode" updates="constant" />
+        <Param name="End JS Routine" val="" valType="extendedCode" updates="constant" />
+        <Param name="End Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" />
+      </CodeComponent>
+    </Routine>
+    <Routine name="screen_instructions">
+      <TextComponent name="screen_instructions_text" plugin="None">
+        <Param name="name" val="screen_instructions_text" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="text" val="AFTER THE LESSON · 2/2&#10;&#10;• Answer 8 short questions within 5 minutes.&#10;• Short answers are enough.&#10;• Minor spelling or grammar errors are fine&#10;  if your meaning is clear.&#10;• Then answer questions about your experience&#10;  and give feedback.&#10;&#10;Press SPACE to continue." valType="str" updates="constant" />
+        <Param name="font" val="Arial" valType="str" updates="constant" />
+        <Param name="color" val="white" valType="color" updates="constant" />
+        <Param name="colorSpace" val="rgb" valType="str" updates="constant" />
+        <Param name="pos" val="(0, 0)" valType="list" updates="constant" />
+        <Param name="letterHeight" val="0.045" valType="code" updates="constant" />
+        <Param name="wrapWidth" val="1.0" valType="code" updates="constant" />
+        <Param name="units" val="height" valType="str" updates="constant" />
+        <Param name="opacity" val="1" valType="code" updates="constant" />
+        <Param name="ori" val="0" valType="code" updates="constant" />
+      </TextComponent>
+      <KeyboardComponent name="screen_instructions_key" plugin="None">
+        <Param name="name" val="screen_instructions_key" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="startType" val="time (s)" valType="str" updates="constant" />
+        <Param name="startVal" val="0" valType="code" updates="constant" />
+        <Param name="stopType" val="duration (s)" valType="str" updates="constant" />
+        <Param name="stopVal" val="" valType="code" updates="constant" />
+        <Param name="saveStartStop" val="False" valType="bool" updates="constant" />
+        <Param name="allowedKeys" val="['space']" valType="list" updates="constant" />
+        <Param name="store" val="last key" valType="str" updates="constant" />
+        <Param name="forceEndRoutine" val="True" valType="bool" updates="constant" />
+        <Param name="discard previous" val="True" valType="bool" updates="constant" />
+        <Param name="storeCorrect" val="False" valType="bool" updates="constant" />
+        <Param name="syncScreenRefresh" val="True" valType="bool" updates="constant" />
+      </KeyboardComponent>
+      <CodeComponent name="screen_instructions_code" plugin="None">
+        <Param name="name" val="screen_instructions_code" valType="code" updates="None" />
+        <Param name="disabled" val="False" valType="bool" updates="None" />
+        <Param name="Code Type" val="Both" valType="str" updates="constant" />
+        <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="Begin Routine" val="screen_instructions_text.alignText = 'left'&#10;" valType="extendedCode" updates="constant" />
+        <Param name="Begin JS Routine" val="screen_instructions_text.setAlignHoriz('left');&#10;" valType="extendedCode" updates="constant" />
+        <Param name="Each Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="Each JS Frame" val="" valType="extendedCode" updates="constant" />
+        <Param name="End Routine" val="" valType="extendedCode" updates="constant" />
+        <Param name="End JS Routine" val="" valType="extendedCode" updates="constant" />
+        <Param name="End Experiment" val="" valType="extendedCode" updates="constant" />
+        <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" />
+      </CodeComponent>
+    </Routine>
+  </Routines>
+  <Flow>
+    <Routine name="screen_consent_overview" />
+    <Routine name="screen_consent_privacy" />
+    <Routine name="screen_consent" />
+    <Routine name="screen_age" />
+    <Routine name="screen_student" />
+    <Routine name="screen_hearing" />
+    <Routine name="screen_maasai_mara" />
+    <Routine name="screen_maasai_mara_study" />
+    <Routine name="screen_english" />
+    <Routine name="screen_ai" />
+    <Routine name="screen_audio_intro" />
+    <Routine name="screen_audio_play" />
+    <Routine name="screen_audio_answer" />
+    <Routine name="screen_audio_retry_intro" />
+    <Routine name="screen_audio_retry_play" />
+    <Routine name="screen_audio_retry_answer" />
+    <Routine name="screen_instructions_audio" />
+    <Routine name="screen_instructions" />
+  </Flow>
+</PsychoPy2experiment>

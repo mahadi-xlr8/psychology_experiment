@@ -1,0 +1,216 @@
+[
+  {
+    "name": "screen_consent_overview",
+    "text": "ABOUT THE STUDY · 1/3\n\n• University course pilot: 15–20 minutes.\n• Complete screening and listen to a lesson.\n• Answer memory questions and give feedback.\n\nPress SPACE to read on.",
+    "keys": [
+      "space"
+    ],
+    "height": 0.045,
+    "wrap_width": 1.0
+  },
+  {
+    "name": "screen_consent_privacy",
+    "text": "YOUR CHOICE & PRIVACY · 2/3\n\n• Taking part is voluntary.\n• Stop anytime, without penalty: press Esc\n  or close the browser.\n• No names, birth dates, emails, or voice/video\n  recordings are requested.\n• Do not enter identifying details.\n\nPress SPACE to read on.",
+    "keys": [
+      "space"
+    ],
+    "height": 0.045,
+    "wrap_width": 1.0
+  },
+  {
+    "name": "screen_consent",
+    "text": "CONSENT · 3/3\n\n• Responses are used for course research by\n  the research team and authorised course staff.\n• After anonymous submission, we may be unable\n  to remove your individual responses.\n\n1 — I have read all pages and agree\n2 — I do not agree",
+    "keys": [
+      "1",
+      "2"
+    ],
+    "field": "consent",
+    "reject": [
+      "2"
+    ],
+    "height": 0.045,
+    "wrap_width": 1.0
+  },
+  {
+    "name": "screen_age",
+    "text": "Are you 18 or older?\n\n1 — Yes\n2 — No",
+    "keys": [
+      "1",
+      "2"
+    ],
+    "field": "age",
+    "reject": [
+      "2"
+    ],
+    "height": 0.045,
+    "wrap_width": 1.0
+  },
+  {
+    "name": "screen_student",
+    "text": "Are you currently a student?\n\n1 — Yes\n2 — No",
+    "keys": [
+      "1",
+      "2"
+    ],
+    "field": "student_status",
+    "height": 0.045,
+    "wrap_width": 1.0
+  },
+  {
+    "name": "screen_hearing",
+    "text": "Can you hear spoken English clearly enough?\n\nUse your current equipment and usual hearing aids.\n\n1 — Yes\n2 — No / not sure",
+    "keys": [
+      "1",
+      "2"
+    ],
+    "field": "hearing",
+    "reject": [
+      "2"
+    ],
+    "height": 0.045,
+    "wrap_width": 1.0
+  },
+  {
+    "name": "screen_maasai_mara",
+    "text": "Before this study, how familiar were you with\nMaasai Mara National Reserve, Kenya?\n\n1 — Not at all\n2 — Slightly\n3 — Moderately\n4 — Very\n5 — Extremely",
+    "keys": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "field": "maasai_mara_familiarity",
+    "reject": [
+      "4",
+      "5"
+    ],
+    "height": 0.045,
+    "wrap_width": 1.0
+  },
+  {
+    "name": "screen_maasai_mara_study",
+    "text": "Have you studied or learned about\nMaasai Mara National Reserve in detail?\n\n1 — Yes\n2 — No\n3 — Not sure",
+    "keys": [
+      "1",
+      "2",
+      "3"
+    ],
+    "field": "maasai_mara_study",
+    "reject": [
+      "1"
+    ],
+    "height": 0.045,
+    "wrap_width": 1.0
+  },
+  {
+    "name": "screen_english",
+    "text": "What is your English level?\n\n1 — Basic (A1–A2)\n2 — Intermediate (B1–B2)\n3 — Advanced (C1–C2 / native)",
+    "keys": [
+      "1",
+      "2",
+      "3"
+    ],
+    "field": "english_level3",
+    "height": 0.045,
+    "wrap_width": 1.0
+  },
+  {
+    "name": "screen_ai",
+    "text": "How familiar are you with AI-generated voices?\n\n1 — Not at all\n2 — Slightly\n3 — Moderately\n4 — Very\n5 — Extremely",
+    "keys": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "field": "ai_familiarity",
+    "height": 0.045,
+    "wrap_width": 1.0
+  },
+  {
+    "name": "screen_audio_intro",
+    "text": "SOUND CHECK\n\n• Set a comfortable volume.\n• Use headphones if available.\n• Listen for one word.\n\nThis checks sound, not English ability.\n\nPress SPACE when ready.",
+    "keys": [
+      "space"
+    ],
+    "height": 0.045,
+    "wrap_width": 1.0
+  },
+  {
+    "name": "screen_audio_play",
+    "text": "Listen to the word.",
+    "audio": "audio/audio_check.wav",
+    "duration": 1.682,
+    "height": 0.045,
+    "audio_delay": 0.7,
+    "wrap_width": 1.0
+  },
+  {
+    "name": "screen_audio_answer",
+    "text": "Which word did you hear?\n\n1 — Apple\n2 — Orange\n3 — Banana\n4 — I could not hear it",
+    "keys": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "field": "audio_answer",
+    "height": 0.045,
+    "wrap_width": 1.0
+  },
+  {
+    "name": "screen_audio_retry_intro",
+    "text": "LET'S TRY ONCE MORE\n\n• Check your audio output and headphones.\n• Adjust the volume.\n\nPress SPACE to replay the word.",
+    "keys": [
+      "space"
+    ],
+    "retry": true,
+    "height": 0.045,
+    "wrap_width": 1.0
+  },
+  {
+    "name": "screen_audio_retry_play",
+    "text": "Listen to the word.",
+    "audio": "audio/audio_check.wav",
+    "duration": 1.682,
+    "retry": true,
+    "height": 0.045,
+    "audio_delay": 0.7,
+    "wrap_width": 1.0
+  },
+  {
+    "name": "screen_audio_retry_answer",
+    "text": "Which word did you hear?\n\n1 — Apple\n2 — Orange\n3 — Banana\n4 — I could not hear it",
+    "keys": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "field": "audio_retry_answer",
+    "retry": true,
+    "height": 0.045,
+    "wrap_width": 1.0
+  },
+  {
+    "name": "screen_instructions_audio",
+    "text": "THE LESSON · 1/2\n\n• Listen once to an English lesson.\n  Length: about 3 minutes 14 seconds.\n• Topic: Maasai Mara National Reserve.\n• Focus on the audio.\n• Do not take notes, replay, switch tabs\n  or use other resources.\n\nPress SPACE to read on.",
+    "keys": [
+      "space"
+    ],
+    "height": 0.045,
+    "eligibility_gate": true,
+    "wrap_width": 1.0
+  },
+  {
+    "name": "screen_instructions",
+    "text": "AFTER THE LESSON · 2/2\n\n• Answer 8 short questions within 5 minutes.\n• Short answers are enough.\n• Minor spelling or grammar errors are fine\n  if your meaning is clear.\n• Then answer questions about your experience\n  and give feedback.\n\nPress SPACE to continue.",
+    "keys": [
+      "space"
+    ],
+    "height": 0.045,
+    "wrap_width": 1.0
+  }
+]

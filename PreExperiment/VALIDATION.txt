@@ -1,0 +1,58 @@
+Revision v6 — 2026-12-06
+
+Changes:
+- Added "Are you currently a student?" immediately after the age screen.
+- Options: 1 — Yes; 2 — No. Both answers continue the experiment.
+- Student response is saved as screen_student_status (1 = Yes, 2 = No).
+- Changed the post-lesson instructions to 8 short questions within 5 minutes.
+- Updated screens.json and regenerated screening.psyexp with build_module.py.
+
+Checks for v6:
+- Parsed JSON and Builder XML; verified all 18 screens match the routine flow.
+- Simulated both student responses and verified Python response storage.
+- Checked JavaScript response storage is present and has no student exclusion.
+- Confirmed old question count/time wording is absent from JSON and XML.
+- Regenerated SHA256SUMS.txt and verified ZIP integrity.
+
+Scope and limits:
+This ZIP contains the screening/instruction module only. It does not contain
+an implemented memory-question test or its countdown. The 8-question/5-minute
+change updates instructions; the actual quiz and timer must be set in the
+separate main experiment. PsychoPy GUI, audio, visual layout, and browser
+end-to-end operation were not tested for this revision.
+
+Historical validation below applies to v5/v4, not the v6 edits:
+------------------------------------------------------------
+Person 3 revision v5 — 2026-12-04
+
+Changes: README removed. Text block centered at (0,0), wrap width narrowed
+from 1.25 to 1.0, text remains left aligned and 0.045 height.
+Lesson instructions now say approximately 3 minutes 14 seconds,
+matching the duration supplied by the user. The actual lesson WAV was not
+provided or measured; this standalone module only includes the sound-check WAV. Memory questions retain their
+separate eight-minute limit. English self-report retains three options.
+
+Apple: macOS Samantha, rate 135 (previously 155); synthetic speech.
+Mono 44.1 kHz 16-bit PCM, duration 0.482 seconds; no digital clipping.
+Both first and retry sound starts are 0.7 seconds after routine onset;
+playback screen lasts 1.682 seconds, preserving 0.5 seconds trailing margin.
+
+Verified: PsychoPy 2026.2.5 Python/PsychoJS compilation; Python AST and complete
+JavaScript syntax; 243 branch simulations in each language; all 17 text screens
+rendered at 1280 x 800 with visible margins on all sides; representative lesson
+screen inspected; revised timing/alignment XML; ZIP contents and integrity.
+
+Known compiler alert: 4210 reports illegal return for custom early-exit JS
+snippets. Returns are inside generated callbacks; complete JS passed syntax
+checks and snippet simulations passed. Browser execution remains untested.
+
+Not tested: actual keyboard/audio end-to-end operation, subjective clarity,
+physical onset timing, other display sizes, saved CSV/partial-data behavior,
+Escape/close, integration or Pavlovia. No online deployment performed.
+
+Consent remains a draft. Study-specific contacts, risks/benefits, incentives,
+retention/storage and withdrawal policy still need confirmation under the
+course/institution requirements. This revision does not certify approval.
+
+V5: text-only duration correction. Builder XML regenerated and parsed;
+ZIP integrity verified. Prior compilation/layout checks were for v4.
