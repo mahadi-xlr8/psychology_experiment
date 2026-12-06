@@ -2,8 +2,8 @@
 
 A PsychoPy experiment for Assignment 5 (Written Mini Proposal). It is a
 **randomized between-subjects experiment** that tests whether a more
-human-like AI tutor helps people remember a short lesson on the **history of
-Lamu, Kenya**.
+human-like AI tutor helps people remember a short lesson on the **Maasai Mara
+National Reserve, Kenya**.
 
 Participants learn the same lesson from one of two AI tutors, then take a
 memory test on what they heard:
@@ -43,9 +43,9 @@ exactly the same lesson.
 | | |
 | --- | --- |
 | **Independent variable** | AI tutor human-likeness, with two levels (`human` = high, `robotic` = low), between subjects |
-| **Dependent variable** | Score on a 12-question short-answer memory test about Lamu, taken right after the lesson. One point per correct answer (0–12). |
+| **Dependent variable** | Score on a 12-question short-answer memory test about the Maasai Mara, taken right after the lesson. One point per correct answer (0–12). |
 | **Held constant** | Script and facts, instructions, viewing time, test questions and response time. Duration, speech rate, volume and intelligibility are matched as closely as possible. |
-| **Possible confounds** | Prior knowledge of Lamu, English proficiency, hearing or vision access, attention, familiarity with AI. Background screening, random assignment and a standardized testing room help control these. |
+| **Possible confounds** | Prior knowledge of the Maasai Mara, English proficiency, hearing or vision access, attention, familiarity with AI. Background screening, random assignment and a standardized testing room help control these. |
 
 The scoring key, acceptable alternative answers and rules for multi-part
 questions are fixed before any data is collected. Answers are scored **blind**,
@@ -63,7 +63,7 @@ without knowing which group they came from.
    No human avatar               Realistic human-like avatar
    Robotic, monotone AI voice    Natural-sounding AI voice
                 └───────────┬───────────┘
-   Same Lamu script and facts; matched duration, speech rate and volume
+   Same Maasai Mara script and facts; matched duration, speech rate and volume
                             │
                   Immediate memory test
          12 short-answer questions | 5 minutes | score 0–12
@@ -72,10 +72,35 @@ without knowing which group they came from.
 ```
 
 Each participant sees only one version, so there are no learning or carryover
-effects and counterbalancing is not needed. Lamu was chosen as the topic
-because few participants are likely to know about it already. Prior knowledge
-is still checked. The script is fact-checked against reliable sources,
-including the UNESCO World Heritage Centre (n.d.).
+effects and counterbalancing is not needed. The Maasai Mara was chosen as the
+topic because few participants are likely to know its details already. Prior
+knowledge is still checked. The script is fact-checked against reliable
+sources before recording.
+
+## Audio script
+
+This is the narration recorded for both audio files (`audio/human.mp3` and
+`audio/robotic.mp3`). Both voices read exactly this text, word for word:
+
+> The Maasai Mara National Reserve is a wildlife area in southwestern Kenya, in East Africa. It is known for its open landscapes and large animal herds. This introduction explores its location, the meaning of its name, its habitats, and the seasonal journeys of its wildlife.
+>
+> The reserve lies beside the border with Tanzania. Across this border is Serengeti National Park. Together, these protected areas form part of one connected ecosystem. Although they belong to different countries, animals move between them as conditions change. Their journeys connect the landscapes on both sides of the border.
+>
+> The name Maasai Mara refers to people and place. Maasai refers to the Maasai people, who have longstanding connections with the region. Mara means spotted in their language. Scattered patches of trees and bushes give the open plains a spotted appearance, providing a visual connection between the name and the landscape.
+>
+> Much of the reserve is savanna, meaning grassland with scattered trees. However, the landscape also includes woodland, wetlands, and vegetation along riverbanks. These different habitats support a variety of wildlife. Travelling from an open plain towards a river reveals changes in the plants and surrounding scenery.
+>
+> The reserve is especially famous for the Great Migration. This is the annual movement of large herds through the wider Serengeti and Mara ecosystem. It is a continuing seasonal journey, rather than a single event. Animals move through different areas as the resources available to them change.
+>
+> Wildebeest are the animals most closely associated with this migration. Despite their large heads and cattle-like appearance, they are a type of antelope. Zebras also take part in the journey. Their striped bodies can be seen among the darker shapes of the wildebeest moving across the plains.
+>
+> The herds travel in search of fresh grass and water. Their movements are closely linked to seasonal rainfall, which influences where grass grows. In the Maasai Mara, large visiting herds are commonly associated with July to October. However, arrival and departure times vary with rainfall and grazing conditions.
+>
+> The Mara River is a well-known feature of the migration route. Herds sometimes gather along its banks before crossing. Moving water makes the journey challenging, and Nile crocodiles living in the river can attack crossing animals. Reaching the opposite bank can therefore be a dangerous part of the migration.
+>
+> Crossings do not happen at predictable moments. A herd may wait near the water before entering. Visitors watching these events are advised to stay inside their vehicles, remain quiet, and avoid blocking the animals. Giving the herds space allows them to choose their route without disturbance.
+>
+> The Maasai Mara forms part of a landscape connecting wildlife, plants, water, and people. Protecting it involves caring for habitats and keeping routes between them open. The animals' seasonal journeys show why different parts of this ecosystem matter, and how changes in one area can affect life elsewhere.
 
 ## Participants
 
@@ -86,18 +111,18 @@ including the UNESCO World Heritage Centre (n.d.).
 - **Inclusion:** aged 18 or over, gives informed consent, understands English
   well enough to follow the lesson.
 - **Exclusion:** cannot properly see or hear the materials, took part in the
-  pilot, or reports a lot of prior knowledge about Lamu.
+  pilot, or reports a lot of prior knowledge about the Maasai Mara.
 
 ## Procedure
 
-1. **Prepare materials.** Write and fact-check the Lamu lesson, then record
+1. **Prepare materials.** Write and fact-check the Maasai Mara lesson, then record
    both versions with identical wording and matched playback. Pilot both for
    clarity, and refine the 12 questions and the scoring rubric.
 2. **Recruit and get consent.** Explain the video and memory test, stress that
    taking part is voluntary and that participants can withdraw before they
    submit anonymously, and get informed consent. Collect only the background
-   information needed (approximate English proficiency, familiarity with Lamu,
-   prior AI experience).
+   information needed (approximate English proficiency, familiarity with the
+   Maasai Mara, prior AI experience).
 3. **Assign and present.** Randomly assign the participant to the low or high
    human-likeness version. In a quiet room, on the same equipment and with the
    same instructions, they watch it **once**, with no notes and no replay.
@@ -138,8 +163,8 @@ At the start, the `assignVoice` code component picks the condition (`human` or
 - **Assignment is a coin flip,** not a strict 1:1 allocation, so the groups
   may not end up at exactly 25 each. Check the counts as data comes in, or
   switch to a pre-shuffled list of conditions.
-- **No background questions yet** (English proficiency, familiarity with Lamu,
-  prior AI experience).
+- **No background questions yet** (English proficiency, familiarity with the
+  Maasai Mara, prior AI experience).
 
 ### Project structure
 
@@ -147,8 +172,8 @@ At the start, the `assignVoice` code component picks the condition (`human` or
 Memory Experiment/
 ├── memory_test.psyexp      # PsychoPy Builder experiment (open this)
 ├── audio/
-│   ├── human.mp3           # Lesson read by the natural-sounding AI voice
-│   └── robotic.mp3         # Lesson read by the robotic, monotone AI voice
+│   ├── human.mp3           # Audio script read by the natural-sounding AI voice
+│   └── robotic.mp3         # Audio script read by the robotic, monotone AI voice
 ├── images/
 │   └── static_image.jpg    # Image shown on screen while the audio plays
 └── data/                   # Results (created when the experiment runs; git-ignored)
@@ -202,8 +227,8 @@ The `data/` folder is in `.gitignore`, so participant data is never committed.
    t-test**.
 3. Report the mean difference, its **95% confidence interval** and the
    **effect size** (Cohen's *d*).
-4. Optionally, explore baseline familiarity with Lamu and English proficiency
-   as covariates.
+4. Optionally, explore baseline familiarity with the Maasai Mara and English
+   proficiency as covariates.
 
 ## Validity
 
@@ -213,7 +238,7 @@ The `data/` folder is in `.gitignore`, so participant data is never committed.
   identical, recordings are piloted for intelligibility and pacing,
   participants are randomly assigned, and scoring is blind with a common key.
   Prior knowledge, English proficiency and AI experience are recorded.
-- **External validity:** a university convenience sample, one English history
+- **External validity:** a university convenience sample, one English-language
   lesson and an immediate test limit how far the results generalize to other
   people, subjects and long-term learning. Future studies could add other
   topics, broader samples, delayed recall, and separate voice and avatar
@@ -234,6 +259,3 @@ The `data/` folder is in `.gitignore`, so participant data is never committed.
 Cross, E. S., & Ramsey, R. (2021). Mind meets machine: Towards a cognitive
 science of human-machine interactions. *Trends in Cognitive Sciences, 25*(3),
 200–212. https://doi.org/10.1016/j.tics.2020.11.009
-
-UNESCO World Heritage Centre. (n.d.). *Lamu Old Town*.
-https://whc.unesco.org/en/list/1055/
