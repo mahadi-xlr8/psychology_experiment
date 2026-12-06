@@ -2,49 +2,48 @@
 
 A PsychoPy experiment for Assignment 5 (Written Mini Proposal). It is a
 **randomized between-subjects experiment** that tests whether a more
-human-like AI tutor helps people remember a short lesson on the **Maasai Mara
+human-like AI voice helps people remember a short lesson on the **Maasai Mara
 National Reserve, Kenya**.
 
-Participants learn the same lesson from one of two AI tutors, then take a
+Participants hear the same lesson from one of two AI voices, then take a
 memory test on what they heard:
 
-- **High human-likeness:** a realistic human-like avatar with a
-  natural-sounding AI voice
-- **Low human-likeness:** a neutral, non-human visual interface with a
-  synthetic, monotone AI voice
+- **High human-likeness:** a natural-sounding AI voice
+- **Low human-likeness:** a synthetic, monotone (robotic) AI voice
 
-The visual and vocal cues change together, so the study tests the tutor's
-**overall** human-likeness. It cannot separate the effect of the voice from
-the effect of the avatar.
+There is **no avatar or other visual manipulation**. In both conditions the
+screen shows the same static photo of the Maasai Mara National Reserve
+(`images/static_image.jpg`) while the audio plays. The **voice is the only
+thing that differs** between the groups.
 
 ## Motivation
 
-AI is more and more often presented through virtual tutors that look and sound
-like people. Cross and Ramsey (2021) argue that to understand human-machine
+AI is more and more often presented through virtual tutors that sound like
+people. Cross and Ramsey (2021) argue that to understand human-machine
 interaction, we need to look at human cognitive processes, at differences in
 machine features, and at what users expect and experience. Their framework does
-not say whether a more human-like AI presentation helps people remember taught
-facts. This study tests that question by comparing two AI tutors that deliver
+not say whether a more human-like AI voice helps people remember taught
+facts. This study tests that question by comparing two AI voices that deliver
 exactly the same lesson.
 
 ## Research question and hypothesis
 
-> Does a human-like AI tutor with a realistic avatar and natural voice help
-> students perform better on a memory test than a less human-like AI tutor?
+> Does a human-like, natural-sounding AI voice help students perform better on
+> a memory test than a robotic, monotone AI voice?
 
-- **Hypothesis (H1):** students who learn from the human-like AI tutor will
-  score higher on the memory test than students who learn from the less
-  human-like AI tutor.
-- **Null hypothesis (H0):** tutor human-likeness has no effect on memory
+- **Hypothesis (H1):** students who learn from the human-like AI voice will
+  score higher on the memory test than students who learn from the robotic
+  AI voice.
+- **Null hypothesis (H0):** voice human-likeness has no effect on memory
   scores.
 
 ## Variables
 
 | | |
 | --- | --- |
-| **Independent variable** | AI tutor human-likeness, with two levels (`human` = high, `robotic` = low), between subjects |
+| **Independent variable** | AI voice human-likeness, with two levels (`human` = high, `robotic` = low), between subjects |
 | **Dependent variable** | Score on a 12-question short-answer memory test about the Maasai Mara, taken right after the lesson. One point per correct answer (0–12). |
-| **Held constant** | Script and facts, instructions, viewing time, test questions and response time. Duration, speech rate, volume and intelligibility are matched as closely as possible. |
+| **Held constant** | Script and facts, the on-screen static image of the Maasai Mara, instructions, test questions and response time. Duration, speech rate, volume and intelligibility are matched as closely as possible. |
 | **Possible confounds** | Prior knowledge of the Maasai Mara, English proficiency, hearing or vision access, attention, familiarity with AI. Background screening, random assignment and a standardized testing room help control these. |
 
 The scoring key, acceptable alternative answers and rules for multi-part
@@ -60,10 +59,10 @@ without knowing which group they came from.
                  Random assignment (1:1)
                 ┌───────────┴───────────┐
    LOW HUMAN-LIKENESS (n = 25)   HIGH HUMAN-LIKENESS (n = 25)
-   No human avatar               Realistic human-like avatar
    Robotic, monotone AI voice    Natural-sounding AI voice
                 └───────────┬───────────┘
    Same Maasai Mara script and facts; matched duration, speech rate and volume
+     Same static Maasai Mara image on screen in both groups (no avatar)
                             │
                   Immediate memory test
          12 short-answer questions | 5 minutes | score 0–12
@@ -118,19 +117,20 @@ This is the narration recorded for both audio files (`audio/human.mp3` and
 1. **Prepare materials.** Write and fact-check the Maasai Mara lesson, then record
    both versions with identical wording and matched playback. Pilot both for
    clarity, and refine the 12 questions and the scoring rubric.
-2. **Recruit and get consent.** Explain the video and memory test, stress that
+2. **Recruit and get consent.** Explain the audio lesson and memory test, stress that
    taking part is voluntary and that participants can withdraw before they
    submit anonymously, and get informed consent. Collect only the background
    information needed (approximate English proficiency, familiarity with the
    Maasai Mara, prior AI experience).
 3. **Assign and present.** Randomly assign the participant to the low or high
-   human-likeness version. In a quiet room, on the same equipment and with the
-   same instructions, they watch it **once**, with no notes and no replay.
+   human-likeness voice. In a quiet room, on the same equipment and with the
+   same instructions, they listen to it **once** through headphones while the
+   static Maasai Mara image is on screen, with no notes and no replay.
 4. **Test memory.** Right after the lesson, the participant answers the same
    12 short-answer questions on their own, within 5 minutes.
 5. **Score, analyze and debrief.** Use anonymous participant IDs, score with
    the fixed key while blind to condition, compare the groups, and debrief
-   participants about the two types of AI presentation.
+   participants about the two types of AI voice.
 
 ## The PsychoPy experiment
 
@@ -139,7 +139,8 @@ This is the narration recorded for both audio files (`audio/human.mp3` and
 1. **Instructions:** tells the participant they will hear a short passage and
    answer questions afterwards. They press `Space` or `Enter` to start.
 2. **Lesson:** the assigned recording plays through headphones while a static
-   image is shown on screen. The routine ends automatically 0.5 s after the
+   photo of the Maasai Mara National Reserve (`images/static_image.jpg`) is
+   shown on screen. The image is the same in both conditions. The routine ends automatically 0.5 s after the
    audio finishes.
 
 Press `Esc` at any time to quit.
@@ -152,12 +153,8 @@ At the start, the `assignVoice` code component picks the condition (`human` or
 | `human`   | High human-likeness | `audio/human.mp3`   | ~3 min 18 s |
 | `robotic` | Low human-likeness  | `audio/robotic.mp3` | ~3 min 18 s |
 
-### Differences from the proposal (still to do)
+### Still to do
 
-- **No avatar video yet.** Both conditions show the same static image
-  (`images/static_image.jpg`), so right now only the **voice** differs. To
-  match the proposal, replace the image with a realistic avatar video for
-  `human` and a non-human interface for `robotic`.
 - **Memory test not built.** The 12 short-answer questions (5-minute limit)
   are not in `memory_test.psyexp` yet.
 - **Assignment is a coin flip,** not a strict 1:1 allocation, so the groups
@@ -175,7 +172,7 @@ Memory Experiment/
 │   ├── human.mp3           # Audio script read by the natural-sounding AI voice
 │   └── robotic.mp3         # Audio script read by the robotic, monotone AI voice
 ├── images/
-│   └── static_image.jpg    # Image shown on screen while the audio plays
+│   └── static_image.jpg    # Maasai Mara photo shown in both conditions while the audio plays
 └── data/                   # Results (created when the experiment runs; git-ignored)
 ```
 
@@ -240,9 +237,10 @@ The `data/` folder is in `.gitignore`, so participant data is never committed.
   Prior knowledge, English proficiency and AI experience are recorded.
 - **External validity:** a university convenience sample, one English-language
   lesson and an immediate test limit how far the results generalize to other
-  people, subjects and long-term learning. Future studies could add other
-  topics, broader samples, delayed recall, and separate voice and avatar
-  manipulations.
+  people, subjects and long-term learning. The study manipulates only the
+  voice, so it says nothing about visual human-likeness (for example an
+  avatar). Future studies could add other topics, broader samples, delayed
+  recall, and a visual avatar manipulation.
 
 ## Ethics
 
@@ -252,7 +250,7 @@ The `data/` folder is in `.gitignore`, so participant data is never committed.
 - Use anonymous participant IDs only. No names go on the test.
 - Store de-identified data securely, limit access to the research team, and
   follow the institution's retention and ethics rules.
-- Debrief participants afterwards about the two types of AI presentation.
+- Debrief participants afterwards about the two types of AI voice.
 
 ## References
 
