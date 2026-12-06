@@ -1,76 +1,167 @@
-# Memory Experiment: Human-like vs. Robotic AI Voice
+# Does AI Human-likeness Affect Students' Memory Performance?
 
-A PsychoPy experiment for a psychology assignment. It tests whether the **voice
-of an AI narrator** affects how well people **remember and learn** spoken
-information.
+A PsychoPy experiment for Assignment 5 (Written Mini Proposal). It is a
+**randomized between-subjects experiment** that tests whether a more
+human-like AI tutor helps people remember a short lesson on the **history of
+Lamu, Kenya**.
 
-Participants listen to the same short passage read by one of two AI-generated
-voices, and then answer questions about what they heard:
+Participants learn the same lesson from one of two AI tutors, then take a
+memory test on what they heard:
 
-- **Human-like AI voice**: natural, expressive speech
-- **Robotic AI voice**: flat, synthetic speech
+- **High human-likeness:** a realistic human-like avatar with a
+  natural-sounding AI voice
+- **Low human-likeness:** a neutral, non-human visual interface with a
+  synthetic, monotone AI voice
 
-## Research question
+The visual and vocal cues change together, so the study tests the tutor's
+**overall** human-likeness. It cannot separate the effect of the voice from
+the effect of the avatar.
 
-> Does listening to a human-like AI voice, compared with a robotic AI voice,
-> change how much of a spoken passage people remember?
+## Motivation
 
-- **Independent variable:** voice type (`human` or `robotic`), tested between
-  subjects
-- **Dependent variable:** memory performance on questions about the passage
-- **Hypothesis (H1):** participants who hear the human-like voice will remember
-  more than participants who hear the robotic voice.
-- **Null hypothesis (H0):** voice type has no effect on memory performance.
+AI is more and more often presented through virtual tutors that look and sound
+like people. Cross and Ramsey (2021) argue that to understand human-machine
+interaction, we need to look at human cognitive processes, at differences in
+machine features, and at what users expect and experience. Their framework does
+not say whether a more human-like AI presentation helps people remember taught
+facts. This study tests that question by comparing two AI tutors that deliver
+exactly the same lesson.
+
+## Research question and hypothesis
+
+> Does a human-like AI tutor with a realistic avatar and natural voice help
+> students perform better on a memory test than a less human-like AI tutor?
+
+- **Hypothesis (H1):** students who learn from the human-like AI tutor will
+  score higher on the memory test than students who learn from the less
+  human-like AI tutor.
+- **Null hypothesis (H0):** tutor human-likeness has no effect on memory
+  scores.
+
+## Variables
+
+| | |
+| --- | --- |
+| **Independent variable** | AI tutor human-likeness, with two levels (`human` = high, `robotic` = low), between subjects |
+| **Dependent variable** | Score on a 12-question short-answer memory test about Lamu, taken right after the lesson. One point per correct answer (0–12). |
+| **Held constant** | Script and facts, instructions, viewing time, test questions and response time. Duration, speech rate, volume and intelligibility are matched as closely as possible. |
+| **Possible confounds** | Prior knowledge of Lamu, English proficiency, hearing or vision access, attention, familiarity with AI. Background screening, random assignment and a standardized testing room help control these. |
+
+The scoring key, acceptable alternative answers and rules for multi-part
+questions are fixed before any data is collected. Answers are scored **blind**,
+without knowing which group they came from.
+
+## Study design
+
+```
+            Eligible adult participants (N = 50)
+              Consent and background screening
+                            │
+                 Random assignment (1:1)
+                ┌───────────┴───────────┐
+   LOW HUMAN-LIKENESS (n = 25)   HIGH HUMAN-LIKENESS (n = 25)
+   No human avatar               Realistic human-like avatar
+   Robotic, monotone AI voice    Natural-sounding AI voice
+                └───────────┬───────────┘
+   Same Lamu script and facts; matched duration, speech rate and volume
+                            │
+                  Immediate memory test
+         12 short-answer questions | 5 minutes | score 0–12
+                            │
+   Blind scoring and comparison of group mean memory scores
+```
+
+Each participant sees only one version, so there are no learning or carryover
+effects and counterbalancing is not needed. Lamu was chosen as the topic
+because few participants are likely to know about it already. Prior knowledge
+is still checked. The script is fact-checked against reliable sources,
+including the UNESCO World Heritage Centre (n.d.).
+
+## Participants
+
+- **Target:** 50 adult volunteers (25 per group), recruited through university
+  announcements and student networks (convenience sampling). This is a
+  practical target for a class project, not a sample size from a power
+  analysis.
+- **Inclusion:** aged 18 or over, gives informed consent, understands English
+  well enough to follow the lesson.
+- **Exclusion:** cannot properly see or hear the materials, took part in the
+  pilot, or reports a lot of prior knowledge about Lamu.
 
 ## Procedure
 
-1. **Instructions:** the participant is told they will hear a short audio
-   passage and answer questions about it afterwards. They press `Space` or
-   `Enter` to begin.
-2. **Listening:** the passage plays through headphones while a static image is
-   shown on screen. The routine ends automatically 0.5 s after the audio
-   finishes.
-3. **Memory test:** the participant answers questions about the passage's
-   content. *(This part is not in `memory_test.psyexp` yet.)*
+1. **Prepare materials.** Write and fact-check the Lamu lesson, then record
+   both versions with identical wording and matched playback. Pilot both for
+   clarity, and refine the 12 questions and the scoring rubric.
+2. **Recruit and get consent.** Explain the video and memory test, stress that
+   taking part is voluntary and that participants can withdraw before they
+   submit anonymously, and get informed consent. Collect only the background
+   information needed (approximate English proficiency, familiarity with Lamu,
+   prior AI experience).
+3. **Assign and present.** Randomly assign the participant to the low or high
+   human-likeness version. In a quiet room, on the same equipment and with the
+   same instructions, they watch it **once**, with no notes and no replay.
+4. **Test memory.** Right after the lesson, the participant answers the same
+   12 short-answer questions on their own, within 5 minutes.
+5. **Score, analyze and debrief.** Use anonymous participant IDs, score with
+   the fixed key while blind to condition, compare the groups, and debrief
+   participants about the two types of AI presentation.
 
-Press `Esc` at any time to quit the experiment.
+## The PsychoPy experiment
 
-### Condition assignment
+### What `memory_test.psyexp` does now
 
-When the experiment starts, each participant is **randomly assigned** to one
-condition (`human` or `robotic`) by the `assignVoice` code component. Both
-recordings use the same script and are almost the same length, so voice type is
-the only thing that differs between conditions.
+1. **Instructions:** tells the participant they will hear a short passage and
+   answer questions afterwards. They press `Space` or `Enter` to start.
+2. **Lesson:** the assigned recording plays through headphones while a static
+   image is shown on screen. The routine ends automatically 0.5 s after the
+   audio finishes.
 
-| Condition | File                | Length    |
-| --------- | ------------------- | --------- |
-| Human-like | `audio/human.mp3`   | ~3 min 18 s |
-| Robotic   | `audio/robotic.mp3` | ~3 min 18 s |
+Press `Esc` at any time to quit.
 
-Assignment is a coin flip, not counterbalanced, so group sizes may end up
-uneven. Check the counts as data comes in.
+At the start, the `assignVoice` code component picks the condition (`human` or
+`robotic`) at random:
 
-## Project structure
+| Condition | Proposal level | File | Length |
+| --------- | -------------- | ---- | ------ |
+| `human`   | High human-likeness | `audio/human.mp3`   | ~3 min 18 s |
+| `robotic` | Low human-likeness  | `audio/robotic.mp3` | ~3 min 18 s |
+
+### Differences from the proposal (still to do)
+
+- **No avatar video yet.** Both conditions show the same static image
+  (`images/static_image.jpg`), so right now only the **voice** differs. To
+  match the proposal, replace the image with a realistic avatar video for
+  `human` and a non-human interface for `robotic`.
+- **Memory test not built.** The 12 short-answer questions (5-minute limit)
+  are not in `memory_test.psyexp` yet.
+- **Assignment is a coin flip,** not a strict 1:1 allocation, so the groups
+  may not end up at exactly 25 each. Check the counts as data comes in, or
+  switch to a pre-shuffled list of conditions.
+- **No background questions yet** (English proficiency, familiarity with Lamu,
+  prior AI experience).
+
+### Project structure
 
 ```
 Memory Experiment/
 ├── memory_test.psyexp      # PsychoPy Builder experiment (open this)
 ├── audio/
-│   ├── human.mp3           # Passage read by the human-like AI voice
-│   └── robotic.mp3         # Passage read by the robotic AI voice
+│   ├── human.mp3           # Lesson read by the natural-sounding AI voice
+│   └── robotic.mp3         # Lesson read by the robotic, monotone AI voice
 ├── images/
 │   └── static_image.jpg    # Image shown on screen while the audio plays
 └── data/                   # Results (created when the experiment runs; git-ignored)
 ```
 
-## Requirements
+### Requirements
 
 - [PsychoPy](https://www.psychopy.org/download.html) **2026.2.5** or newer
   (the version used to build and pilot the experiment)
 - Headphones for the participant
 - A quiet testing room
 
-## Running the experiment
+### Running the experiment
 
 1. Open `memory_test.psyexp` in **PsychoPy Builder**.
 2. Click **Run**. (Use **Pilot** mode for test runs.)
@@ -79,43 +170,70 @@ Memory Experiment/
 4. The experiment opens full screen. Hand over to the participant once the
    instructions appear.
 
-Run each participant in the same room, on the same computer and at the same
-volume so the conditions stay comparable.
+Test every participant in the same room, on the same computer and at the same
+volume, so the conditions stay comparable.
 
-## Data output
+### Data output
 
 Each run saves files to `data/`, named
 `<participant>_memory_test_<date>.csv` (plus `.log` and `.psydat`). Pilot runs
-have the `pilot` prefix.
+start with `pilot`.
 
 Important columns in the CSV:
 
-| Column                 | Meaning                                   |
-| ---------------------- | ----------------------------------------- |
-| `participant`          | Participant ID                            |
-| `session`              | Session number                            |
-| `voiceCondition`       | `human` or `robotic`                      |
-| `audioFile`            | Which audio file was played               |
-| `audioDurationSeconds` | Length of the audio played, in seconds    |
+| Column                 | Meaning                                    |
+| ---------------------- | ------------------------------------------ |
+| `participant`          | Participant ID                             |
+| `session`              | Session number                             |
+| `voiceCondition`       | `human` or `robotic`                       |
+| `audioFile`            | Which audio file was played                |
+| `audioDurationSeconds` | Length of the audio played, in seconds     |
 | `startKey.rt`          | Time taken to start after the instructions |
 | `narration.started` / `narration.stopped` | When the audio started and stopped |
-| `date`, `psychopyVersion`, `frameRate` | Session details              |
+| `date`, `psychopyVersion`, `frameRate` | Session details               |
 
-The `data/` folder is in `.gitignore`, so participant data is never committed
-to the repository.
+The `data/` folder is in `.gitignore`, so participant data is never committed.
 
 ## Analysis plan
 
-1. Score each participant's memory test (for example, the number of correct
-   answers).
-2. Compare the mean scores of the `human` and `robotic` groups with an
-   **independent-samples t-test**. If the scores are not normally distributed,
-   use a **Mann–Whitney U test** instead.
-3. Report the effect size (Cohen's *d*) as well as the *p*-value.
+1. Score each memory test with the fixed answer key, blind to condition
+   (0–12).
+2. Compare the mean scores of the two groups with an **independent-samples
+   t-test**.
+3. Report the mean difference, its **95% confidence interval** and the
+   **effect size** (Cohen's *d*).
+4. Optionally, explore baseline familiarity with Lamu and English proficiency
+   as covariates.
+
+## Validity
+
+- **Internal validity:** differences in content, length, voice clarity or test
+  administration could change memory scores for reasons other than
+  human-likeness. To prevent this, the script and testing protocol are
+  identical, recordings are piloted for intelligibility and pacing,
+  participants are randomly assigned, and scoring is blind with a common key.
+  Prior knowledge, English proficiency and AI experience are recorded.
+- **External validity:** a university convenience sample, one English history
+  lesson and an immediate test limit how far the results generalize to other
+  people, subjects and long-term learning. Future studies could add other
+  topics, broader samples, delayed recall, and separate voice and avatar
+  manipulations.
 
 ## Ethics
 
 - Get informed consent from every participant before they start.
-- Tell participants they can stop at any time (`Esc`) with no consequences.
-- Store data anonymously, using participant IDs only and no names.
-- Debrief participants afterwards and explain the purpose of the study.
+- Participation is voluntary. Participants can withdraw before they submit,
+  with no consequences.
+- Use anonymous participant IDs only. No names go on the test.
+- Store de-identified data securely, limit access to the research team, and
+  follow the institution's retention and ethics rules.
+- Debrief participants afterwards about the two types of AI presentation.
+
+## References
+
+Cross, E. S., & Ramsey, R. (2021). Mind meets machine: Towards a cognitive
+science of human-machine interactions. *Trends in Cognitive Sciences, 25*(3),
+200–212. https://doi.org/10.1016/j.tics.2020.11.009
+
+UNESCO World Heritage Centre. (n.d.). *Lamu Old Town*.
+https://whc.unesco.org/en/list/1055/
